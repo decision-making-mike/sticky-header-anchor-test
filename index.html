@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+    <header>
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+            }
+            a {
+                color: black;
+                display: block;
+            }
+            #viewport-anchor-content-3::before {
+                display: block;
+                content: " ";
+                margin-top: -100px;
+                height: 100px;
+                background: brown;
+                pointer-events: none;
+            }
+        </style>
+    </header>
+    <body>
+        <div style="position: sticky; top: 0; height: 100px; width: 100%; background: turquoise;">
+            <a href="#viewport-anchor-content-1">
+                Link to vieport anchor content 1
+            </a>
+            <a href="#viewport-anchor-content-2">
+                Link to vieport anchor content 2
+            </a>
+            <a href="#viewport-anchor-content-3">
+                Link to vieport anchor content 3
+            </a>
+            <a href="#viewport-anchor-content-4">
+                Link to vieport anchor content 4
+            </a>
+        </div>
+        <div>
+            <div>Start content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div id="viewport-anchor-content-1" style="padding-top: 100px; border: 2px solid black;">
+                Viewport anchor content 1. This solution involves defining a top padding, which may not be so troubling in practice, but still is a thing that wasn't designed.
+            </div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div style="border: 2px solid black;">
+                <span id="viewport-anchor-content-2" style="margin-top: -100px; padding-bottom: 100px; display: block;"></span>
+                Viewport anchor content 2. This solution does not involve visible additions, like empty space, but still there is an invisible element added.
+            </div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div id="viewport-anchor-content-3" style="border: 2px solid black;">
+                Viewport anchor content 3. Not working, I don't know why.
+            </div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div id="viewport-anchor-content-4" style="border: 2px solid black; scroll-margin-top: 100px;">
+                Viewport anchor content 4. The cleanest solution from the code-clutter point of view, but I'm not sure whether "scroll-margin-top" is intended to cover this use case (I don't fully understand <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-margin-top">MDN</a>).
+            </div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>Content</div>
+            <div>End content</div>
+        </div>
+    </body>
+</html>
