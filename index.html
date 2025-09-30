@@ -1,3 +1,12 @@
+<!--
+    SOURCES
+
+    https://css-tricks.com/hash-tag-links-padding/
+    https://css-tricks.com/fixed-headers-and-jump-links-the-solution-is-scroll-margin-top/
+
+    TODO An issue that might be worth investigation is why solution 1 and 4 seem to put the contents pixel-perfectly in the same place, but solution 2 not. If one manages to add a border to solution 3, one may check how solution 3 compares to others, too. Without borders all solutions put the contents pixel-perfectly in the same place All this happens at least in Google Chrome.
+-->
+
 <!DOCTYPE html>
 <html>
     <header>
@@ -11,11 +20,14 @@
                 display: block;
             }
             #viewport-anchor-content-3::before {
+                content: "abc";
                 display: block;
-                content: " ";
                 margin-top: -100px;
+                /* If the absolute value of "margin-top" is bigger than the value of "height", some existing content is weirdly doubled and superimposed over itself with a several-pixels shift (at least Google Chrome), and that causes an unpleasant look. */
                 height: 100px;
                 background: brown;
+                visibility: hidden;
+                /* I don't know why Chris specifies this. */
                 pointer-events: none;
             }
         </style>
@@ -79,8 +91,8 @@
             <div>Content</div>
             <div>Content</div>
             <div>Content</div>
-            <div id="viewport-anchor-content-3" style="border: 2px solid black;">
-                Viewport anchor content 3. Not working, I don't know why.
+            <div id="viewport-anchor-content-3">
+                Viewport anchor content 3. This solution uses a pseudo-element, so it's not as clean as it could be. Not working when on this element there is specified either the property "border", "padding", or "display", I don't know why (well, I didn't check all the CSS properties, so I guess there might be others for which it doesn't work, too). Surprisingly, it works if either "margin" or "outline" is set.
             </div>
             <div>Content</div>
             <div>Content</div>
@@ -125,7 +137,7 @@
             <div>Content</div>
             <div>Content</div>
             <div id="viewport-anchor-content-4" style="border: 2px solid black; scroll-margin-top: 100px;">
-                Viewport anchor content 4. The cleanest solution from the code-clutter point of view, but I'm not sure whether "scroll-margin-top" is intended to cover this use case (I don't fully understand <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-margin-top">MDN</a>).
+                Viewport anchor content 4. The cleanest solution from the code-clutter point of view, but I'm not sure whether "scroll-margin-top" is intended to cover this use case. It seems to work, right, but after reading MDN I think it's rather for those use cases that involve scrolling, not jumping like through links to an anchor.
             </div>
             <div>Content</div>
             <div>Content</div>
